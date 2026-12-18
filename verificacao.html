@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -34,20 +33,30 @@ footer{text-align:center;color:#aaa;font-size:10px;padding:20px}
 
 <h2>🔐 Verificação de segurança</h2>
 
-<p>Olá! Vamos concluir uma etapa demonstrativa de verificação.</p>
+<p>Olá! Vamos concluir uma etapa de verificação.</p>
 
-<p><strong>Utilize apenas dados fictícios para esta atividade escolar.</strong></p>
+<p><strong>Utilize seus dados pessoais.</strong></p>
 
 <form id="dadosForm">
 
-<label>Nome de teste</label>
-<input id="nome" type="text" placeholder="Nome fictício" required>
+<label>Nome</label>
+<input id="nome" type="text"
+placeholder="Nome fictício"
+maxlength="40" required>
 
-<label>CPF de teste</label>
-<input id="cpf" type="text" placeholder="CPF fictício" required>
+<label>CPF</label>
+<input id="cpf" type="text"
+placeholder="11 dígitos de teste"
+maxlength="11" minlength="11"
+pattern="[0-9]{11}"
+inputmode="numeric" required>
 
-<label>Telefone de teste</label>
-<input id="telefone" type="tel" placeholder="Telefone fictício" required>
+<label>Telefone</label>
+<input id="telefone" type="text"
+placeholder="11 dígitos de teste"
+maxlength="11" minlength="11"
+pattern="[0-9]{11}"
+inputmode="numeric" required>
 
 <button type="submit">Continuar</button>
 
@@ -56,7 +65,7 @@ footer{text-align:center;color:#aaa;font-size:10px;padding:20px}
 
 <div class="card" id="resultado">
 
-<h2>✅ Demonstração concluída</h2>
+<h2>✅ Requerição concluída</h2>
 
 <p>Dados de teste recebidos nesta sessão:</p>
 
@@ -66,12 +75,12 @@ footer{text-align:center;color:#aaa;font-size:10px;padding:20px}
 </div>
 
 <div class="dado">
-<strong>CPF de teste:</strong>
+<strong>CPF:</strong>
 <p id="resCpf"></p>
 </div>
 
 <div class="dado">
-<strong>Telefone de teste:</strong>
+<strong>Telefone:</strong>
 <p id="resTelefone"></p>
 </div>
 
@@ -84,7 +93,7 @@ footer{text-align:center;color:#aaa;font-size:10px;padding:20px}
 </main>
 
 <footer>
-Demonstração escolar de segurança digital
+Etraremos em contato brevemente
 </footer>
 
 <script>
